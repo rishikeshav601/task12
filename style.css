@@ -1,0 +1,69 @@
+:root {
+    --card-bg: #e5e9cb;
+    --card-shadow: rgba(0, 0, 0, 0.1);
+    --primary-color: #007bff;
+    --text-color: #5a3d3d;
+    --badge-color: rgb(102, 8, 27);
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: #d4d0d0;
+    margin: 0;
+    padding: 2rem;
+    color: var(--text-color);
+    height: 100vh;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--card-bg);
+    box-shadow: 0 0 10px var(--card-shadow);
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+    transition: transform 0.3s ease;
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.content {
+    padding: 1rem;
+    text-align: center;
+}
+
+.pricing {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.img {
+    width: 100%;
+    height: 70%;
+    border-radius: 10px;
+    object-fit: fill;
+}
+
+.rating {
+    margin-bottom: 5rem;
+    color: goldenrod;
+}
+
+.new::before {
+    content: "New";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--badge-color);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px 0 10px 0;
+}
